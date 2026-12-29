@@ -1,0 +1,34 @@
+name: Limpeza e Validacao CSV
+
+on:
+  push:
+    paths:
+      - "dados_brutos.csv"
+      - "limpar_dados.py"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  processar-csv:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout do repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Executar script de limpeza
+        run: python limpar_dados.py
+
+      - name: Guardar ficheiros gerados
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add dados_limpos.csv pendencias.csv relatorio.txt
+          git diff --staged --quiet || git commit -m "chore: atualizar saidas da automacao CSV"
+          git push
