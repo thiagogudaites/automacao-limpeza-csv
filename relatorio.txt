@@ -1,0 +1,5 @@
+=== RELATORIO DE PROCESSAMENTO ===
+Total de linhas lidas: 8
+Duplicadas removidas: 1
+Registros validos (dados_limpos.csv): 4
+Registros com erro (pendencias.csv): 3
