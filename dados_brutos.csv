@@ -1,0 +1,9 @@
+id,nome,email,data_cadastro,valor
+1,  maria silva ,maria.silva@email.com,12/05/2026,150.50
+2,JOAO SOUZA,joao.souza@email.com,2026-05-13,200.00
+3,  ana   costa,ana.costa@email.com,14/05/2026,99.90
+1,  maria silva ,maria.silva@email.com,12/05/2026,150.50
+4,pedro alves,,15/05/2026,320.00
+5,carla mendes,carla.mendes@email.com,2026-05-16,
+6,lucas pereira,lucas.email.invalido,17/05/2026,45.00
+7,  fernanda lima ,fernanda.lima@email.com,18/05/2026,180.75
